@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Ben10-dle</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div id="lang-selector">
+        <span class="flag active" data-lang="it">🇮🇹 IT</span>
+        <span class="flag" data-lang="en">🇬🇧 EN</span>
+      </div>
+      <h1 id="titolo">BEN 10 <span class="dle">-DLE</span></h1>
+      <p id="sottotitolo" style="color: #a3c4ab;">Indovina l'alieno misterioso di oggi!</p>
+    </header>
+
+    <div class="search-container">
+      <div class="input-area">
+        <input type="text" id="ricerca" placeholder="Digita il nome di un alieno..." autocomplete="off">
+        <button id="invia">Invia</button>
+      </div>
+      <div id="dropdown-suggerimenti" class="dropdown hidden"></div>
+    </div>
+
+    <div class="guesses-container">
+      <div class="grid-header">
+        <div class="col-header" id="col-alieno">Personaggio</div>
+        <div class="col-header" id="col-genere">Genere</div>
+        <div class="col-header" id="col-specie">Specie</div>
+        <div class="col-header" id="col-serie">Serie</div>
+        <div class="col-header" id="col-fazione">Fazione</div>
+        <div class="col-header" id="col-omnitrix">Omnitrix</div>
+        <div class="col-header" id="col-forma">Forma</div>
+        <div class="col-header" id="col-colore">Colore</div>
+        <div class="col-header" id="col-altezza">Altezza</div>
+        <div class="col-header" id="col-peso">Peso</div>
+      </div>
+      <div id="grid-risposte" class="grid-body">
+        <!-- Righe dei tentativi generate dinamicamente -->
+      </div>
+    </div>
+  </div>
+
+  <div id="toast-container"></div>
+
+  <div id="win-modal" class="modal hidden">
+    <div class="modal-content">
+      <h2>🎉 VITTORIA! 🎉</h2>
+      <p id="win-message"></p>
+      <button id="btn-rigioca">Gioca ancora</button>
+    </div>
+  </div>
+
+  <footer id="footer-disclaimer">
+    <p id="testo-footer">Questo è un progetto amatoriale creato dai fan, senza scopo di lucro. Ben 10 e tutti i personaggi associati sono marchi registrati di Cartoon Network. Questo sito non traccia gli utenti e non utilizza cookie di profilazione.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
